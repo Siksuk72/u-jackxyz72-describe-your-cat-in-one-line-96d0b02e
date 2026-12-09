@@ -42,6 +42,7 @@ The program writes exactly that one line to /output/entry.txt.
 
 import os
 
+# Second-pass note: every clause names something only this cat does.
 ENTRY_TEXT = (
     "Kiko wears one white sock and a torn ear, headbutts my door at "
     "5 a.m. for breakfast, ate the spider plant, and now naps on the "
